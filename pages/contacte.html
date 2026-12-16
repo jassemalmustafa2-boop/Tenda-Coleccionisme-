@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacta'ns | La Peça Rara</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="topbar">
+            <a class="brand" href="../index.html">La Peça Rara</a>
+            <a class="cart-link" href="cistell.html">Cistell (3)</a>
+        </div>
+        <nav class="main-nav" aria-label="Navegació principal">
+            <a href="../index.html">Inici</a>
+            <a href="processadors.html">Col·lecció</a>
+            <a class="current" href="contacte.html">Contacta'ns</a>
+        </nav>
+    </header>
+
+    <main class="contact-section">
+        <h1>Contacta'ns</h1>
+        <p class="section-intro">Omple el formulari i et respondrem tan aviat com puguem.</p>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Les teves dades</legend>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="nom">Nom i cognoms</label>
+                        <input id="nom" name="nom" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="correu">Correu electrònic</label>
+                        <input id="correu" name="correu" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="telefon">Telèfon (opcional)</label>
+                        <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>La teva consulta</legend>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="motiu">Motiu del contacte</label>
+                        <select id="motiu" name="motiu" required>
+                            <option value="">Selecciona un motiu</option>
+                            <option value="producte">Consulta sobre un producte</option>
+                            <option value="comanda">Estat d'una comanda</option>
+                            <option value="devolucio">Canvis i devolucions</option>
+                            <option value="altre">Un altre motiu</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="comanda">Número de comanda (opcional)</label>
+                        <input id="comanda" name="comanda" type="text">
+                    </div>
+                    <div class="form-field full-width">
+                        <span class="field-label">Com prefereixes que et responguem?</span>
+                        <div class="radio-options">
+                            <label><input type="radio" name="resposta" value="correu" checked> Per correu</label>
+                            <label><input type="radio" name="resposta" value="telefon"> Per telèfon</label>
+                        </div>
+                    </div>
+                    <div class="form-field full-width">
+                        <label for="missatge">Missatge</label>
+                        <textarea id="missatge" name="missatge" rows="5" required></textarea>
+                    </div>
+                </div>
+            </fieldset>
+
+            <label class="privacy-check">
+                <input type="checkbox" name="privacitat" required>
+                He llegit i accepto la política de privacitat.
+            </label>
+            <div class="form-actions">
+                <button class="button button-secondary" type="reset">Esborra-ho tot</button>
+                <button class="button" type="submit">Envia el missatge</button>
+            </div>
+        </form>
+    </main>
+
+    <footer><p>&copy; 2026 La Peça Rara · Botiga de col·leccionisme</p></footer>
+</body>
+</html>

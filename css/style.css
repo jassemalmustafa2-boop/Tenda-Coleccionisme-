@@ -1,0 +1,499 @@
+/* Estils comuns: colors, capçalera i peu */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #252a30;
+    background: #f2f3f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header {
+    color: #fff;
+    background: #222831;
+}
+
+.topbar {
+    min-height: 70px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cart-link {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cart-link:hover,
+.main-nav a:hover {
+    color: #ff9a45;
+}
+
+.main-nav {
+    min-height: 46px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    background: #303741;
+}
+
+.main-nav a {
+    color: #e8eaed;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.main-nav a.current {
+    color: #ff9a45;
+}
+
+/* Botó destacat reutilitzat al catàleg i al formulari */
+.button {
+    display: inline-block;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 5px;
+    color: #20242a;
+    background: #ff9a45;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #ffad68;
+}
+
+.hero {
+    width: 84%;
+    max-width: 1120px;
+    margin: 38px auto 24px;
+    padding: 56px;
+    border-radius: 10px;
+    color: #fff;
+    background: #303741;
+}
+
+.eyebrow {
+    margin: 0 0 14px;
+    color: #ffb36e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    margin: 0 0 16px;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.15;
+}
+
+.hero > p:not(.eyebrow) {
+    max-width: 560px;
+    margin: 0 0 24px;
+    color: #d3d7dd;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.benefits {
+    width: 84%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    border-radius: 8px;
+    background: #fff;
+    text-align: center;
+}
+
+.benefits p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.content-section,
+.contact-section {
+    width: 84%;
+    max-width: 1120px;
+    margin: 42px auto 60px;
+}
+
+.content-section > h1,
+.content-section > h2,
+.contact-section > h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+.section-intro {
+    margin: 0 0 26px;
+    color: #68717b;
+    line-height: 1.6;
+}
+
+.category-card {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-radius: 8px;
+    color: #252a30;
+    background: #fff;
+    text-decoration: none;
+}
+
+.category-card:hover {
+    box-shadow: 0 4px 16px rgba(30, 40, 50, 0.1);
+}
+
+.category-icon {
+    width: 64px;
+    height: 64px;
+    display: grid;
+    flex: 0 0 64px;
+    place-items: center;
+    border-radius: 6px;
+    background: #e5e7ea;
+    font-size: 30px;
+}
+
+.category-card strong,
+.category-card small {
+    display: block;
+}
+
+.category-card small {
+    margin-top: 6px;
+    color: #68717b;
+}
+
+.category-arrow {
+    margin-left: auto;
+    color: #df7624;
+    font-size: 24px;
+}
+
+/* Graella del catàleg */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.product-card {
+    overflow: hidden;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(30, 40, 50, 0.06);
+}
+
+.product-image {
+    height: 190px;
+    background: #e1e3e6;
+}
+
+.product-details {
+    padding: 18px;
+}
+
+.brand-name {
+    margin: 0 0 7px;
+    color: #68717b;
+    font-size: 12px;
+}
+
+.product-details h2,
+.cart-product-info h2 {
+    margin: 0 0 12px;
+    font-size: 17px;
+}
+
+.price {
+    margin: 0 0 16px;
+    color: #252a30;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Formulari de contacte */
+.contact-section {
+    max-width: 760px;
+}
+
+.contact-section form {
+    padding: 22px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0 0 20px;
+    padding: 18px;
+    border: 1px solid #d5d9de;
+    border-radius: 6px;
+}
+
+legend {
+    padding: 0 7px;
+    font-weight: bold;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.form-field label,
+.field-label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd0d6;
+    border-radius: 4px;
+    background: #fff;
+    font: inherit;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.radio-options {
+    display: flex;
+    gap: 22px;
+}
+
+.radio-options label,
+.privacy-check {
+    font-size: 14px;
+}
+
+.privacy-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.form-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.button-secondary {
+    color: #343a40;
+    background: #e1e3e6;
+}
+
+.button-secondary:hover {
+    background: #d2d5d9;
+}
+
+/* Dues columnes del cistell */
+.cart-layout {
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    align-items: start;
+    gap: 22px;
+}
+
+.cart-products {
+    display: grid;
+    gap: 12px;
+}
+
+.cart-item {
+    min-height: 120px;
+    padding: 14px;
+    display: grid;
+    grid-template-columns: 82px minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 14px;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.cart-thumbnail {
+    width: 82px;
+    height: 82px;
+    border-radius: 5px;
+    background: #e1e3e6;
+}
+
+.cart-product-info h2 {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.quantity {
+    color: #68717b;
+    font-size: 12px;
+}
+
+.quantity input {
+    width: 52px;
+    margin-top: 5px;
+    padding: 7px 4px;
+    border: 1px solid #cbd0d6;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.item-price {
+    white-space: nowrap;
+}
+
+.order-summary {
+    padding: 20px;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.order-summary h2 {
+    margin: 0 0 20px;
+    font-size: 18px;
+}
+
+.order-summary > p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #555e68;
+    font-size: 14px;
+}
+
+.free-shipping {
+    color: #42774b;
+}
+
+.order-summary .order-total {
+    padding-top: 14px;
+    border-top: 1px solid #e1e3e6;
+    color: #252a30;
+    font-size: 17px;
+}
+
+.button-full {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.continue-link {
+    margin-top: 14px;
+    display: block;
+    color: #4a545e;
+    font-size: 13px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+footer {
+    padding: 22px 8%;
+    color: #e8eaed;
+    background: #222831;
+    text-align: center;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Adaptació per a pantalles petites */
+@media (max-width: 760px) {
+    .hero,
+    .benefits,
+    .content-section,
+    .contact-section {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 38px 28px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        grid-template-columns: 68px minmax(0, 1fr) auto;
+    }
+
+    .cart-thumbnail {
+        width: 68px;
+        height: 68px;
+    }
+
+    .item-price {
+        grid-column: 2 / -1;
+    }
+}
+
+@media (max-width: 520px) {
+    .topbar,
+    .main-nav {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .form-actions .button {
+        width: 100%;
+    }
+}
